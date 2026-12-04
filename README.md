@@ -22,8 +22,6 @@ I create high-performing UGC-style videos for brands using a precise AI workflow
 [Link to video or embed here once uploaded]
 
 
-Upload your two ready UGC videos to this repo (or a release / external link) and replace the placeholders above.
-
 ## My Workflow
 
 1. **Character sheet**: Written description only to hyper-realistic 3-panel reference (close-up, full-body front, full-body back)
