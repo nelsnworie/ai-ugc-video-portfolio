@@ -1,41 +1,64 @@
-# AI UGC Videos That Help Brands Sell
+# AI UGC Video Creation Portfolio
 
-I make realistic UGC videos for products. The people look real, speak naturally, and show the product in a way that makes viewers want to buy.
+**Photorealistic, character-consistent UGC videos that convert.**
 
-Brands use these videos for ads, organic posts, and influencer style content without hiring actors or crews.
+I create high-performing UGC-style videos for brands using a precise AI workflow that locks in identity, location, product, and dialogue. The result looks and feels like real people casually talking to their audience, not polished ads.
 
-## Sample Videos
+## Why brands work with me
 
-**Video 1**  
-[Add your video link or upload here]
+- **Character consistency**: Face, skin texture, body, outfit locked across every shot
+- **Authentic UGC structure**: Hook → Problem → Product in action → Payoff → CTA
+- **Natural speech & lip sync**: Conversational English (or any accent) with real pauses and reactions
+- **Product accuracy**: Exact packaging, lettering, and design from your references
+- **Fast turnaround**: Character + location + product sheets → final video
 
-**Video 2**  
-[Add your video link or upload here]
+## Sample Work
 
-Once you upload the two videos, replace the placeholders above with short descriptions of what each video does for the product.
+### Sample 1: [Video Title / Brand]
+[Link to video or embed here once uploaded]
 
-## How the videos work
 
-Every video follows a simple structure that keeps people watching and moves them toward a purchase:
+### Sample 2: [Video Title / Brand]
+[Link to video or embed here once uploaded]
 
-1. Hook that stops the scroll
-2. A clear problem the viewer relates to
-3. The product being used or unboxed
-4. The result or payoff
-5. One clear next step
 
-The characters stay consistent. Skin texture, face, clothes, and surroundings stay the same. Products look accurate. Speech is natural with proper lip sync.
+> Upload your two ready UGC videos to this repo (or a release / external link) and replace the placeholders above.
 
-## What I can do for you
+## My Workflow
 
-Send me your product images and a short description of who you sell to. I deliver a finished vertical video you can run as an ad or post.
+1. **Character sheet** — Written description only → hyper-realistic 3-panel reference (close-up, full-body front, full-body back)
+2. **Location sheet** — Written description only → multi-panel environment reference
+3. **Product sheet** — Real product images → accurate packaging and product views
+4. **Video generation** — All three sheets attached as references + detailed timed script with locked dialogue, lip sync, continuity, and negative constraints
 
-Typical length is 20 to 30 seconds. Ready for Instagram, TikTok, or paid ads.
+Every video follows the proven UGC framework:
+- **Hook** – Reason to keep watching
+- **Problem** – Relatable need or challenge
+- **Product in action** – Unboxing, applying, wearing, using
+- **Payoff** – Clear result or discovery
+- **CTA** – One clear next step
 
-## Contact
+## What I deliver
 
-Nelson Nworie  
-GitHub: https://github.com/nelsnworie  
-X: https://x.com/nelsnworie
+- Vertical 9:16 UGC videos or any format of your choice (typically 15–30 seconds)
+- Consistent character and setting across cuts
+- Natural handheld feel, realistic skin/fabric/product physics
+- Direct-to-camera speech with accurate lip sync
+- Ready for cold outreach or platform posting
 
-Send a message with your product and I will reply with next steps.
+## Services
+
+- Single UGC video (character + location + product + final cut)
+- Batch production for multiple products or angles
+- Character / location / product sheet packages for brands that want to own the references
+- Revisions focused on authenticity and conversion
+
+## Contact & Collaboration
+
+Ready to test a video for your product?   
+**X / Twitter:** [@nelsnworie](https://x.com/nelsnworie)  
+**Email / nelsnworie@gmail.com**
+
+---
+
+*Portfolio optimized for cold pitches and job applications in the AI UGC / AI video niche. Replace sample placeholders with your real videos before sending.*
