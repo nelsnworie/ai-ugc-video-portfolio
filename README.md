@@ -7,10 +7,10 @@ I create high-performing UGC-style videos for brands using a precise AI workflow
 ## Why brands work with me
 
 - **Character consistency**: Face, skin texture, body, outfit locked across every shot
-- **Authentic UGC structure**: Hook → Problem → Product in action → Payoff → CTA
-- **Natural speech & lip sync**: Conversational English (or any accent) with real pauses and reactions
+- **Authentic UGC structure**: Hook to Problem to Product in action to Payoff to CTA
+- **Natural speech and lip sync**: Conversational English (or any accent) with real pauses and reactions
 - **Product accuracy**: Exact packaging, lettering, and design from your references
-- **Fast turnaround**: Character + location + product sheets → final video
+- **Fast turnaround**: Character + location + product sheets to final video
 
 ## Sample Work
 
@@ -22,25 +22,25 @@ I create high-performing UGC-style videos for brands using a precise AI workflow
 [Link to video or embed here once uploaded]
 
 
-> Upload your two ready UGC videos to this repo (or a release / external link) and replace the placeholders above.
+Upload your two ready UGC videos to this repo (or a release / external link) and replace the placeholders above.
 
 ## My Workflow
 
-1. **Character sheet** — Written description only → hyper-realistic 3-panel reference (close-up, full-body front, full-body back)
-2. **Location sheet** — Written description only → multi-panel environment reference
-3. **Product sheet** — Real product images → accurate packaging and product views
-4. **Video generation** — All three sheets attached as references + detailed timed script with locked dialogue, lip sync, continuity, and negative constraints
+1. **Character sheet**: Written description only to hyper-realistic 3-panel reference (close-up, full-body front, full-body back)
+2. **Location sheet**: Written description only to multi-panel environment reference
+3. **Product sheet**: Real product images to accurate packaging and product views
+4. **Video generation**: All three sheets attached as references plus detailed timed script with locked dialogue, lip sync, continuity, and negative constraints
 
 Every video follows the proven UGC framework:
-- **Hook** – Reason to keep watching
-- **Problem** – Relatable need or challenge
-- **Product in action** – Unboxing, applying, wearing, using
-- **Payoff** – Clear result or discovery
-- **CTA** – One clear next step
+- **Hook**: Reason to keep watching
+- **Problem**: Relatable need or challenge
+- **Product in action**: Unboxing, applying, wearing, using
+- **Payoff**: Clear result or discovery
+- **CTA**: One clear next step
 
 ## What I deliver
 
-- Vertical 9:16 UGC videos or any format of your choice (typically 15–30 seconds)
+- Vertical 9:16 UGC videos or any format of your choice (typically 15 to 30 seconds)
 - Consistent character and setting across cuts
 - Natural handheld feel, realistic skin/fabric/product physics
 - Direct-to-camera speech with accurate lip sync
@@ -55,10 +55,8 @@ Every video follows the proven UGC framework:
 
 ## Contact & Collaboration
 
-Ready to test a video for your product?   
+Ready to test a video for your product?  
 **X / Twitter:** [@nelsnworie](https://x.com/nelsnworie)  
-**Email / nelsnworie@gmail.com**
+**Email:** nelsnworie@gmail.com
 
----
-
-*Portfolio optimized for cold pitches and job applications in the AI UGC / AI video niche. Replace sample placeholders with your real videos before sending.*
+Portfolio optimized for cold pitches and job applications in the AI UGC / AI video niche. Replace sample placeholders with your real videos before sending.
